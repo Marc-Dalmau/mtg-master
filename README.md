@@ -1,4 +1,4 @@
-# MTG Master — MTG Commander Deck Builder, EDH Analyzer and Collection Manager
+# MTG Master — MTG Commander Deck Builder, Deck Analyzer and Collection Manager
 
 **MTG Master** is a browser-based Magic: The Gathering Commander (EDH) deck builder, AI deck analyzer and MTG collection manager. Build and tune decks, check Commander bracket fit, search cards by effect, discover combos, test opening hands and play online with friends.
 
@@ -13,6 +13,7 @@ Build complete, legal 100-card Commander decks for casual tables, upgraded preco
 - ✓ Commander Deck Builder
 - ✓ Deck-Aware Card Discovery
 - ✓ Deck Analysis and Shareable Verdicts
+- ✓ Deck Optimizer
 - ✓ Natural-Language Card Search
 - ✓ Commander Combo Detection and Possible Combo Upgrades
 - ✓ Collection Manager and Card Scanner
@@ -33,6 +34,7 @@ Build complete, legal 100-card Commander decks for casual tables, upgraded preco
 - [Deck builder and management](#commander-deck-builder-and-deck-management)
 - [Deck imports and exports](#import-and-export-decklists)
 - [AI deck analysis](#commander-deck-analysis)
+- [Deck Optimizer](#deck-optimizer)
 - [Detected and possible combos](#commander-combo-detection)
 - [Commander brackets and Rule Zero](#commander-brackets-power-level-and-rule-zero)
 - [Collection manager and scanner](#collection-manager-and-card-scanner)
@@ -50,7 +52,8 @@ Use MTG Master directly in your browser. Visit **[mtgmaster.app](https://mtgmast
 
 | Commander tool                  | What it helps you do                                                                   | Open it                                                                                                         |
 | ------------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| AI Commander Deck Analyzer      | Evaluate power, bracket fit, consistency, mana, interaction, combos and win conditions | [Analyze a Commander deck](https://mtgmaster.app/ai-commander-deck-analyzer)                                    |
+| Deck Analyzer                   | Evaluate power, bracket fit, consistency, mana, interaction, combos and win conditions | [Analyze a Commander deck](https://mtgmaster.app/ai-commander-deck-analyzer)                                    |
+| Deck Optimizer                  | Review card swaps for a saved Commander or Pauper Commander deck                       | Open **Deck Optimizer** from a deck you own                                                                     |
 | AI Commander Deck Builder       | Build a complete deck around a commander, strategy, bracket and available card pool    | [Build a Commander deck](https://mtgmaster.app/ai-commander-deck-builder)                                       |
 | Deck-Aware Card Discovery       | Find legal nonland cards that fit a saved deck, including collection-owned options      | Open **Discover Cards** from one of your saved decks                                                             |
 | Possible Combo Upgrades        | Find known lines that reuse deck cards and need exactly one or two additions             | Open **New possible combos** below **Combos** in deck detail                                                     |
@@ -66,8 +69,8 @@ Use MTG Master directly in your browser. Visit **[mtgmaster.app](https://mtgmast
 
 1. Sign in and open **Decks Library** to paste a text decklist or create a blank deck.
 2. Review the commander, format, imported cards and legality warnings.
-3. Open **Analyze** for strengths, weaknesses and suggested changes, or **Discover Cards** for cards that fit your list.
-4. Compare suggestions with your Collection, add missing cards to Wishboard and test opening hands.
+3. Open **Deck Analyzer** to review strengths and weaknesses, or **Discover Cards** to find individual additions.
+4. Open **Deck Optimizer** to set goals and review suggested swaps. Try the changes in a private copy, test opening hands or add missing cards to Wishboard.
 5. Save a deck version before making further changes, then share the deck or bring it to Remote Table.
 
 Check the displayed credit cost before starting a paid tool. Some AI results take a few minutes.
@@ -182,7 +185,7 @@ Each recommendation includes a reason to help you decide whether it belongs in y
 
 ## Commander Deck Analysis
 
-The **AI Commander Deck Analyzer** helps you understand your deck's strengths, find opportunities to improve it and prepare for the games you want to play.
+The **Deck Analyzer** helps you understand your deck's strengths, find opportunities to improve it and prepare for the games you want to play.
 
 ### What the analysis reviews
 
@@ -204,6 +207,19 @@ Get a readable verdict with strengths, areas to improve, power scores and practi
 **General power** gives you an overview of your deck's strength. The **in-bracket score** helps you understand how it fits the bracket you want to play. Read them alongside the verdict to plan upgrades and talk about your deck with your group.
 
 Explore advice on mana, card draw, interaction and win conditions, then choose the changes that support your plan. Compare suggested cards and their prices, try the revised list and run another analysis as your deck evolves.
+
+## Deck Optimizer
+
+Tune a Commander or Pauper Commander deck you already play. Open an editable deck you own and choose **Deck Optimizer** in the MTG Master bar. Use the latest compatible Deck Analyzer report or start with the decklist alone.
+
+- Pick up to three objectives, such as consistency, resilience or mana base. Set a change limit, a budget and a collection preference. Commander decks can also target a bracket.
+- Use **Cards to keep** to protect key cards and the combo preference to preserve the combos MTG Master detects in your list.
+- Review what comes out, what goes in, and how the swaps affect your deck and the cost of copies you still need.
+- Apply the swaps you select, save them as a private copy to playtest, or add missing cards to Wishboard.
+
+**Start optimization** shows the credit cost. You can leave while the optimizer works and open the newest saved report from **Last Optimization** on your deck.
+
+[Read the illustrated Deck Optimizer guide](https://mtgmaster.app/commander-guides/deck-optimizer)
 
 ## Commander Brackets, Power Level and Rule Zero
 
@@ -476,7 +492,7 @@ The AI builder offers Collection-based options, including collection-only mode w
 
 ### Does MTG Master support Pauper Commander?
 
-Yes. Deck management, building, legality checks, evaluation, card discovery and Remote Table recognize Pauper Commander as a separate format. Choose PDH before importing or building. Commander DNA requires regular Commander decks.
+Yes. Deck management, building, legality checks, evaluation, optimization, card discovery and Remote Table recognize Pauper Commander as a separate format. Choose PDH before importing or building. Commander DNA requires regular Commander decks.
 
 ### Can I use MTG Master on my phone?
 
